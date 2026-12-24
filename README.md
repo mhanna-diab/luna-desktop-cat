@@ -41,3 +41,7 @@ Her settings and undo history are kept in `.desktop-cat` in your user folder.
 ## Change her look
 
 The pictures in `art` were made with Gemini and Leonardo.Ai. `python draw_cat.py` cuts them out, turns them into pixel art and writes `sprites.bin`. Her walk is made in code from one standing picture. `python draw_icon.py` makes the icon.
+
+## License
+
+The code is under the [MIT License](LICENSE). The pictures in `art`, and the sprites, icon and animation made from them, are not covered by it.
