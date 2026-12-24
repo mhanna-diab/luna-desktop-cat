@@ -44,4 +44,4 @@ The pictures in `art` were made with Gemini and Leonardo.Ai. `python draw_cat.py
 
 ## License
 
-The code is under the [MIT License](LICENSE). The pictures in `art`, and the sprites, icon and animation made from them, are not covered by it.
+Luna is open source. Everything here, the code and the pictures, is under the [MIT License](LICENSE): download her, use her, change her and share her, as long as you keep the license text with your copy.
