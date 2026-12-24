@@ -1,0 +1,22 @@
+{
+  "cat_name": "Luna",
+  "main_folder": "Luna_files",
+  "by_name": [
+    { "match": "^(invoice|receipt)", "folder": "Receipts" }
+  ],
+  "by_type": {
+    "Installers": [".exe", ".msi", ".msix", ".msixbundle", ".iso", ".apk"],
+    "3D Printing": [".3mf", ".stl", ".step", ".stp", ".obj", ".gcode", ".glb", ".fbx", ".ply", ".amf", ".blend", ".mtl"],
+    "Drawings": [".dxf", ".dwg"],
+    "Arduino\\{name}": [".ino"],
+    "Python": [".py", ".ipynb"],
+    "Presentations": [".pptx", ".ppt", ".key"],
+    "Documents": [".docx", ".doc", ".pdf", ".xlsx", ".xls", ".csv", ".txt", ".md", ".rtf", ".odt", ".epub", ".docm", ".xlsm"],
+    "Pictures": [".png", ".jpg", ".jpeg", ".gif", ".webp", ".bmp", ".heic", ".svg", ".avif", ".tif", ".tiff", ".psd"],
+    "Videos": [".mp4", ".mov", ".mkv", ".webm", ".avi"],
+    "Music": [".mp3", ".wav", ".m4a", ".flac", ".ogg", ".aac"],
+    "Archives": [".zip", ".rar", ".7z", ".tgz", ".gz", ".tar"]
+  },
+  "anything_else": "Other",
+  "wait_an_hour": [".txt", ".md", ".py", ".ipynb", ".ino", ".blend", ".psd"]
+}
